@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: integracion-clientes
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    listener:
+      simple:
+        default-requeue-rejected: false
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.example.rabbitmqdemo: INFO
+
